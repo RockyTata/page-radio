@@ -3,6 +3,7 @@
 <p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <b>한국어</b></p>
 
 <p align="center"><a href="https://github.com/RockyTata/page-radio/releases/download/v0.4/one-page-newyear.mp4">🎆 새해 홍보 영상 (38초)</a></p>
+<p align="center">🎉 새해 이스터에그: 12월 31일을 뜯으면 받침판이 드러나고 새 달력이 떨어져요. 자정엔 8가지 스타일이 함께 1월 1일로 넘어가요 (스타일 화면 제목을 길게 누르면 리허설)</p>
 
 <p align="center"><b>다이얼을 돌려 오늘의 주파수를 찾아보세요.</b><br>오프라인 안드로이드 달력 · 테마 9개 · 4개 언어</p>
 

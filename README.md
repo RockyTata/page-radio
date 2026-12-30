@@ -3,6 +3,7 @@
 <p align="center"><b>English</b> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a></p>
 
 <p align="center"><a href="https://github.com/RockyTata/page-radio/releases/download/v0.4/one-page-newyear.mp4">🎆 New Year promo (38s, tearing into Jan 1, 2027)</a></p>
+<p align="center">🎉 New Year easter eggs: tear Dec 31 to reveal the backboard and a fresh calendar drops in; at midnight all 8 styles flip to Jan 1 together (long-press the title on the style page to rehearse)</p>
 
 <p align="center"><b>Turn the dial and tune in to today.</b><br>Offline calendar · 9 styles · 4 languages</p>
 
