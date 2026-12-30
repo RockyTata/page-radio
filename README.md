@@ -1,6 +1,8 @@
-<h1 align="center">Page Radio</h1>
+<h1 align="center">One Page Calendar</h1>
 
 <p align="center"><b>English</b> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a></p>
+
+<p align="center"><a href="https://github.com/RockyTata/page-radio/releases/download/v0.4/one-page-newyear.mp4">🎆 New Year promo (38s, tearing into Jan 1, 2027)</a></p>
 
 <p align="center"><b>Turn the dial and tune in to today.</b><br>Offline calendar · 9 styles · 4 languages</p>
 

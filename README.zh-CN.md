@@ -1,6 +1,8 @@
-<h1 align="center">一页电台</h1>
+<h1 align="center">一页日历</h1>
 
 <p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <b>简体中文</b> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a></p>
+
+<p align="center"><a href="https://github.com/RockyTata/page-radio/releases/download/v0.4/one-page-newyear.mp4">🎆 跨年宣传片（38 秒，撕出 2027 年 1 月 1 日）</a></p>
 
 <p align="center"><b>拧一下旋钮，把收音机调到今天。</b><br>离线安卓日历 · 9 种玩法 · 4 种语言</p>
 
@@ -54,7 +56,7 @@
 
 ## 安装和隐私
 
-用安卓手机打开 [page-radio-0.4.apk](https://github.com/RockyTata/page-radio/releases/download/v0.4/page-radio-0.4.apk) 安装。这是「一页日历」的独立样机，两款可以一起装，记录分开存。
+用安卓手机打开 [page-radio-0.4.apk](https://github.com/RockyTata/page-radio/releases/download/v0.4/page-radio-0.4.apk) 安装。它和一页日历正式版可以一起装，记录分开存。
 
 收音机模拟调台，不用联网。应用只申请震动权限，记录留在手机里。包名是 `vip.rocky233.yiye.radio`。[核对安装包的 SHA-256](SHA256SUMS.txt)
 

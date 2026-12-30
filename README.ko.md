@@ -1,6 +1,8 @@
-<h1 align="center">한 장 라디오</h1>
+<h1 align="center">한 장 달력</h1>
 
 <p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <b>한국어</b></p>
+
+<p align="center"><a href="https://github.com/RockyTata/page-radio/releases/download/v0.4/one-page-newyear.mp4">🎆 새해 홍보 영상 (38초)</a></p>
 
 <p align="center"><b>다이얼을 돌려 오늘의 주파수를 찾아보세요.</b><br>오프라인 안드로이드 달력 · 테마 9개 · 4개 언어</p>
 
@@ -54,7 +56,7 @@
 
 ## 설치와 개인정보 보호
 
-안드로이드 휴대폰에서 [page-radio-0.4.apk](https://github.com/RockyTata/page-radio/releases/download/v0.4/page-radio-0.4.apk) 파일을 열어 설치하세요. 이 체험판은 정식 앱인 ‘一页日历’와 함께 설치할 수 있어요. 기록은 따로 저장돼요.
+안드로이드 휴대폰에서 [page-radio-0.4.apk](https://github.com/RockyTata/page-radio/releases/download/v0.4/page-radio-0.4.apk) 파일을 열어 설치하세요. 이 체험판은 정식 앱와 함께 설치할 수 있어요. 기록은 따로 저장돼요.
 
 라디오 주파수를 맞추는 동작은 인터넷 없이도 작동해요. 진동 권한만 요청하고 기록은 기기 안에 저장해요. 패키지 이름은 `vip.rocky233.yiye.radio`예요. [SHA-256으로 APK 확인하기](SHA256SUMS.txt)
 

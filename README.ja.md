@@ -1,6 +1,8 @@
-<h1 align="center">一頁ラジオ</h1>
+<h1 align="center">一頁暦</h1>
 
 <p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp;·&nbsp; <b>日本語</b> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a></p>
+
+<p align="center"><a href="https://github.com/RockyTata/page-radio/releases/download/v0.4/one-page-newyear.mp4">🎆 年越しプロモ動画（38秒）</a></p>
 
 <p align="center"><b>つまみを回して、今日にチューニング。</b><br>オフラインカレンダー · 9種類 · 4言語</p>
 
@@ -54,7 +56,7 @@
 
 ## インストールとプライバシー
 
-Android端末で [page-radio-0.4.apk](https://github.com/RockyTata/page-radio/releases/download/v0.4/page-radio-0.4.apk) を開いてインストールします。この試作版は正式版の「一页日历」と一緒に使えます。記録は別々に保存されます。
+Android端末で [page-radio-0.4.apk](https://github.com/RockyTata/page-radio/releases/download/v0.4/page-radio-0.4.apk) を開いてインストールします。この試作版は正式版と一緒に使えます。記録は別々に保存されます。
 
 ラジオの選局は端末内で再現しています。通信は不要で、使う権限は振動だけです。記録は端末内に保存されます。パッケージ名は `vip.rocky233.yiye.radio` です。[SHA-256でAPKを確認](SHA256SUMS.txt)
 
