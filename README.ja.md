@@ -2,6 +2,8 @@
 
 <p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp;·&nbsp; <b>日本語</b> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a></p>
 
+<p align="center">📻 姉妹アプリ <a href="page-fm/">一頁ラジオ</a>：同じダイヤルで本物のラジオ局を受信</p>
+
 <p align="center"><a href="https://github.com/RockyTata/page-radio/releases/download/v0.4/one-page-newyear.mp4">🎆 年越しプロモ動画（38秒）</a></p>
 <p align="center">🎉 年越しの隠し要素：12月31日をめくると台紙が現れ新しい暦が落ちてくる。0時には8種類が一斉に1月1日へ（スタイル画面のタイトル長押しでリハーサル）</p>
 

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="114" android:viewportHeight="114">
+    <!-- 胡桃木上的横向音孔和三条铜饰。 -->
+    <path android:pathData="M0,0H114V114H0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="43" android:centerY="25" android:gradientRadius="84"
+                android:startColor="#ac7040" android:centerColor="#754529" android:endColor="#2c130e"/>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M0,36H114 M0,43H114 M0,50H114 M0,57H114 M0,64H114 M0,71H114 M0,78H114"
+        android:strokeColor="#5cffdfa2" android:strokeWidth="4.4"/>
+    <path android:pathData="M0,35H114 M0,42H114 M0,49H114 M0,56H114 M0,63H114 M0,70H114 M0,77H114"
+        android:strokeColor="#371e15" android:strokeWidth="4.4"/>
+    <path android:pathData="M0,42H114 M0,56H114 M0,70H114" android:strokeColor="#d8ab6a" android:strokeWidth="1.7"/>
+    <!-- 徽章缩在安卓图标的安全圈内，沿用机身同一只飞鸟。 -->
+    <group android:pivotX="57" android:pivotY="57" android:scaleX="0.535" android:scaleY="0.535" android:rotation="-5">
+        <path android:pathData="M57,9a51,51 0,1 0,0 102a51,51 0,1 0,0 -102" android:fillColor="#9a1d0e08"/>
+        <path android:pathData="M57,10a47,47 0,1 0,0 94a47,47 0,1 0,0 -94" android:strokeColor="#48210f" android:strokeWidth="2">
+            <aapt:attr name="android:fillColor">
+                <gradient android:startX="30" android:startY="12" android:endX="72" android:endY="103">
+                    <item android:color="#fff3d0" android:offset="0"/>
+                    <item android:color="#e8b674" android:offset="0.27"/>
+                    <item android:color="#a4733d" android:offset="0.45"/>
+                    <item android:color="#fff3cf" android:offset="0.69"/>
+                    <item android:color="#b37633" android:offset="1"/>
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path android:pathData="M57,16a41,41 0,1 0,0 82a41,41 0,1 0,0 -82" android:strokeColor="#5b2916" android:strokeWidth="1.6">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="45" android:centerY="32" android:gradientRadius="66"
+                    android:startColor="#ef5731" android:centerColor="#c12b15" android:endColor="#761306"/>
+            </aapt:attr>
+        </path>
+        <path android:pathData="M16,49Q56,39 66,58Q80,31 113,25Q81,41 71,66L80,76 64,70 44,84 53,66Q45,50 16,49Z"
+            android:fillColor="#6d250a" android:strokeColor="#5a280f" android:strokeWidth="2"/>
+        <path android:pathData="M16,47Q56,37 66,56Q80,29 113,23Q81,39 71,64L80,74 64,68 44,82 53,64Q45,48 16,47Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:startX="50" android:startY="32" android:endX="58" android:endY="81"
+                    android:startColor="#fff4ca" android:centerColor="#ffe6aa" android:endColor="#edb461"/>
+            </aapt:attr>
+        </path>
+    </group>
+</vector>

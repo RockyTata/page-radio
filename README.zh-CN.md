@@ -2,6 +2,8 @@
 
 <p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <b>简体中文</b> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a></p>
 
+<p align="center">📻 新做了姊妹 App <a href="page-fm/">一页电台</a>：同一台收音机，拧旋钮听真电台</p>
+
 <p align="center"><a href="https://github.com/RockyTata/page-radio/releases/download/v0.4/one-page-newyear.mp4">🎆 跨年宣传片（38 秒，撕出 2027 年 1 月 1 日）</a></p>
 <p align="center">🎉 跨年彩蛋：12 月 31 日撕到底会露出底板、掉下一本新日历；零点 8 款一起翻到 1 月 1 日（换款页长按标题可预演）</p>
 

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#382018"><meta name="apple-mobile-web-app-capable" content="yes">
+<title>一页电台</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="radio.css?v=3">
+<script defer src="lib/hls.min.js"></script>
+<script defer src="fm.js?v=8"></script>
+</head><body><main id="room">
+<section id="radio" aria-label="一页电台">
+<div id="speaker">
+ <div class="linen">
+ <div class="brand">
+ <svg viewBox="0 0 114 112" aria-hidden="true">
+ <defs><linearGradient id="foil" x1=".2" y1="0" x2=".7" y2="1"><stop stop-color="#ffefd0"/><stop offset=".24" stop-color="#ebcb92"/><stop offset=".51" stop-color="#a17541"/><stop offset=".67" stop-color="#fff4d5"/><stop offset="1" stop-color="#996431"/></linearGradient><radialGradient id="ruby" cx=".33" cy=".18" r=".78"><stop stop-color="#e24e29"/><stop offset=".6" stop-color="#b32715"/><stop offset="1" stop-color="#77170c"/></radialGradient></defs>
+ <circle cx="57" cy="57" r="47" stroke="#603719" stroke-width="2.6" fill="url(#foil)"/><circle cx="57" cy="57" r="41.5" stroke="#583113" stroke-width="2" fill="url(#ruby)"/>
+ <path d="M16 48Q56 38 66 57Q80 30 113 24Q81 40 71 65L80 75 64 69 44 83 53 65Q45 49 16 48Z" stroke="#67350c" stroke-width="2" fill="url(#foil)"/>
+ <path d="M16 47Q56 37 66 56Q80 29 113 23Q81 39 71 64L80 74 64 68 44 82 53 64Q45 48 16 47Z" fill="#ffe4ac"/>
+ </svg><span>一页电台</span>
+ </div>
+ </div>
+</div>
+<div id="crystal">
+ <div class="window">
+ <div id="station"><small id="where">关机</small><b id="sname">一页电台</b><span id="ssub">点一下音量旋钮开机</span></div>
+ <div id="band" role="slider" tabindex="0" aria-label="调台刻度" aria-valuemin="88" aria-valuemax="108">
+  <div id="axis"><svg id="ruler" viewBox="0 0 600 118" preserveAspectRatio="none" aria-hidden="true"></svg>
+  <svg id="marks" viewBox="0 0 600 118" preserveAspectRatio="none" aria-hidden="true"></svg>
+  <div id="beacon"></div><div id="needle"><i></i></div></div>
+ </div>
+ <div class="readout"><span class="freq">FM <b id="mhz"></b> <small>MHz</small></span><span id="hint" aria-live="polite"></span></div>
+ <div class="reflection"></div>
+ </div>
+</div>
+<div id="wheels">
+ <div class="rotor" id="volume" role="slider" aria-label="音量，点一下开关声音" aria-valuemin="0" aria-valuemax="100" tabindex="0"><label>音量</label></div>
+ <div id="magic"><div class="housing"><div id="eye"><div id="phosphor"></div><i></i></div></div><label id="tell">调谐</label></div>
+ <div class="rotor" id="tuner" role="slider" aria-label="调台旋钮" aria-valuemin="88" aria-valuemax="108" tabindex="0"><label>调台</label></div>
+</div>
+<div id="keyboard"></div>
+</section>
+
+</main><audio id="air" preload="none" playsinline></audio></body></html>
